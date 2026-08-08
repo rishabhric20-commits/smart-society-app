@@ -1,0 +1,6 @@
+{
+  "name": "SmartSociety",
+  "description": "Role-based apartment management platform featuring maintenance ticketing, payment processing, QR visitor entry, facility slot booking, society notices, and financial accounting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
