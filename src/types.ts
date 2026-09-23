@@ -198,6 +198,14 @@ export interface FinancialSummary {
   netReserve: number;
 }
 
+export interface SystemAuditLog {
+  id: string;
+  action: string;
+  details: string;
+  timestamp: string;
+  user: string;
+}
+
 export interface NotificationItem {
   id: string;
   title: string;
